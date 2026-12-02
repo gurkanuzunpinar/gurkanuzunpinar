@@ -12,6 +12,10 @@ Yanlış bir rakamın paraya mal olduğu işler için yapay zekâ sistemleri gel
 Muhasebe verisi için üretimde çalışan deterministik ayrıştırma ve doğrulama motoru. Dokuz akaryakıt istasyonunun yazarkasalarından gün sonunda basılan Z raporlarını, ayda ortalama 1.500 adet, vergi beyanına giren doğrulanmış muhasebe kayıtlarına dönüştürüyor. Tasarım kuralı: bir değer ya fişin kendi aritmetiğiyle kanıtlanır ya da bir insanın önüne gelir. Depoda sentetik veriyle çalıştırılabilen bir referans uygulama da var.
 `Python` `FastAPI` `SQL Server` `PaddleOCR` `pytest`: 598 commit ve 2.850+ otomatik test.
 
+**[Fatura Yönlendirme Ajanı: vaka çalışması](https://github.com/gurkanuzunpinar/invoice-routing-agent/blob/main/README.tr.md)**
+Tedarikçilerin e-faturaları sık sık yanlış şubenin posta kutusuna düşüyor. Bu sistem günde üç kez, başında kimse olmadan bu faturaları bulup doğru şubeye taşıyor; entegrasyon olmadığı için bir muhasebe çalışanının kullandığı aktarma işlevini kullanıyor. Emin olmadığı faturayı muhasebe ekibine soruyor, ekibin cevapları kurala dönüşüyor. Her çalışmayı bir yapay zekâ ajanı denetliyor ve kodu düzeltebiliyor, ama faturaların gideceği yeri değiştiren bir değişiklik insan onayı olmadan canlıya alınmıyor. Kasım 2026'dan beri canlıda; bugün tek bir ofis bilgisayarında çalışıyor, bir sunucuya taşınıp 7/24 çalışabilir. Depoda sentetik veriyle çalıştırılabilen bir örnek uygulama da var.
+`Python` `SQLite` `pytest` `Claude Code` `git worktree`: ilk on altı günde 194 fatura otomatik taşındı.
+
 ## Nasıl çalışıyorum
 
 - **Hata asla sessiz geçmemeli.** Makul görünen yanlış bir değer boş hücreden daha tehlikelidir; bu yüzden belirsizlik gizlenmez, gösterilir.

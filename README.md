@@ -12,6 +12,10 @@ I build AI systems for work where a wrong number costs money. I'm self-taught: I
 A deterministic parsing and verification engine for accounting data, running in production. Every month it turns an average of 1,500 end-of-day Z-reports, printed by the fiscal cash registers of nine fuel stations, into validated accounting records that go into tax filings. The design rule: a value is either proven by the receipt's own arithmetic or put in front of a person. The repository includes a runnable reference implementation on synthetic data.
 `Python` `FastAPI` `SQL Server` `PaddleOCR` `pytest`: 598 commits and 2,850+ automated tests.
 
+**[Invoice Routing Agent: case study](https://github.com/gurkanuzunpinar/invoice-routing-agent)**
+Supplier e-invoices keep landing in the wrong branch's mailbox. This system finds them and moves them to the right branch three times a day, unattended, using the same transfer function a clerk uses, because there is no integration to call. When it isn't sure, it asks the accounting team, and their answers become rules. An AI agent reviews every run and can fix the code, but a change that would route an invoice differently doesn't go live without a person's approval. In production since November 2026; runs on one office PC and could move to a server and run 24/7. The repository includes a runnable reference implementation on synthetic data.
+`Python` `SQLite` `pytest` `Claude Code` `git worktrees`: 194 invoices moved automatically in its first sixteen days.
+
 ## How I work
 
 - **Errors must never pass silently.** A plausible wrong value is more dangerous than an empty cell, so uncertainty is shown, not hidden.
